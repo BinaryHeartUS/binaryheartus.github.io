@@ -31,6 +31,19 @@ You can then edit your code in that branch
    npm run preview
    ```
 
+## Forms integration
+
+Embedded forms use the private `@binaryheartus/forms-renderer` package. Grant
+this repository read access under the package's **Manage Actions access**
+settings. The CI and deploy workflows use their built-in `GITHUB_TOKEN` with
+`packages: read`.
+
+Set published Forms public URLs in `src/data/chapterForms.json` using the
+`https://forms.binaryheart.org/forms/{formId}` format. Request forms are routed
+to the nearest chapter based on the visitor's ZIP code; if that chapter has no
+request URL configured, the National request form is used. Blank URLs are
+intentional until each form is ready.
+
 ```
 Ready to deploy to production?
 Commit your code and create a PR. You can then request a review
