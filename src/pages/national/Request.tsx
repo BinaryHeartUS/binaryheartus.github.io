@@ -81,7 +81,7 @@ export default function Request() {
               Request Tech from <BinaryHeartText />
             </h1>
             <p className="text-xl leading-8 text-gray-700">
-              Enter your ZIP code to find the request form for your nearest BinaryHeart chapter.
+              Enter your zip code to find your nearest BinaryHeart chapter.
             </p>
           </div>
         </div>
