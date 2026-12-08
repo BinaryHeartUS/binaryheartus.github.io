@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import BinaryHeartText from '../../components/BinaryHeartText';
 import EmbeddedForm from '../../components/EmbeddedForm';
+import NTRequestForm from '../nt/NTRequestForm';
 import chaptersData from '../../data/chapters.json';
 import chapterForms from '../../data/chapterForms.json';
 import type { Chapter } from '../../types/chapters';
@@ -70,7 +71,12 @@ export default function Request() {
   const nearestChapterFormUrl = nearestChapter?.shortName
     ? Object.entries(chapterForms).find(([key]) => key === nearestChapter.shortName)?.[1].requestForm.formUrl ?? ''
     : '';
-  const requestFormUrl = nearestChapterFormUrl || chapterForms.national.requestForm.formUrl;
+  const isNtRequest = nearestChapter?.shortName === 'NT';
+  const hasNearestChapterRequestForm = isNtRequest || Boolean(nearestChapterFormUrl);
+  const requestFormUrl = isNtRequest
+    ? ''
+    : nearestChapterFormUrl || chapterForms.national.requestForm.formUrl;
+  const hasRequestForm = isNtRequest || Boolean(requestFormUrl);
 
   return (
     <main className="grow relative z-10">
@@ -116,7 +122,7 @@ export default function Request() {
                   We couldn't find a chapter for that ZIP code. The National request form will be used.
                 </p>
               )}
-              {!isLookingUpZip && hasResolvedZip && nearestChapter && nearestChapterFormUrl && (
+              {!isLookingUpZip && hasResolvedZip && nearestChapter && hasNearestChapterRequestForm && (
                 <p className="flex justify-center">
                   <span className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-green-50 px-3 py-1 font-medium text-green-800">
                     <svg aria-hidden="true" className="h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
@@ -126,12 +132,12 @@ export default function Request() {
                   </span>
                 </p>
               )}
-              {!isLookingUpZip && hasResolvedZip && nearestChapter && !nearestChapterFormUrl && (
+              {!isLookingUpZip && hasResolvedZip && nearestChapter && !hasNearestChapterRequestForm && (
                 <p className="text-amber-700">
                   {nearestChapter.name} doesn't have a request form configured yet. The National request form will be used.
                 </p>
               )}
-              {!isLookingUpZip && hasResolvedZip && !requestFormUrl && (
+              {!isLookingUpZip && hasResolvedZip && !hasRequestForm && (
                 <p className="mt-2 text-gray-700">
                   The request form is not configured yet. Please check back soon.
                 </p>
@@ -142,7 +148,8 @@ export default function Request() {
             </div>
           </section>
 
-          {!isLookingUpZip && hasResolvedZip && requestFormUrl && (
+          {!isLookingUpZip && hasResolvedZip && isNtRequest && <NTRequestForm />}
+          {!isLookingUpZip && hasResolvedZip && !isNtRequest && requestFormUrl && (
             <section className="rounded-2xl bg-white/80 p-8 shadow-lg">
               <EmbeddedForm formUrl={requestFormUrl} />
             </section>
