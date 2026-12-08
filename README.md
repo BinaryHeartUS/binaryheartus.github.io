@@ -34,9 +34,9 @@ You can then edit your code in that branch
 ## Forms integration
 
 Embedded forms use the private `@binaryheartus/forms-renderer` package. Grant
-this repository read access to the package and configure a `NODE_AUTH_TOKEN`
-repository or environment secret with GitHub Packages read access before
-installing dependencies or running the CI and deploy workflows.
+this repository read access under the package's **Manage Actions access**
+settings. The CI and deploy workflows use their built-in `GITHUB_TOKEN` with
+`packages: read`.
 
 Set published Forms public URLs in `src/data/chapterForms.json` using the
 `https://forms.binaryheart.org/forms/{formId}` format. Request forms are routed
