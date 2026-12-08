@@ -1,11 +1,10 @@
 import BinaryHeartText from '../../components/BinaryHeartText';
-import DonateForm from '../../components/DonateForm';
+import NTDonateForm from './NTDonateForm';
 import { NEW_TRIER_COLORS } from '../../utils/brandColors';
-import chapterForms from '../../data/chapterForms.json';
+import { NT_DONATE_FIELD_IDS, NT_DONATE_GOOGLE_FORM_URL } from './ntDonateConfig';
+import { makeNtDonateSubmit } from './ntDonateSubmit';
 
 export default function Donate() {
-  const donateFormConfig = chapterForms.NT?.donateForm;
-
   return (
     <main className="grow relative z-10">
       {/* Hero Section */}
@@ -111,12 +110,12 @@ export default function Donate() {
               </div>
 
               {/* Donation Form */}
-              {donateFormConfig && (
-                <DonateForm 
-                  formUrl={donateFormConfig.formUrl}
+              <NTDonateForm
+                  formUrl={NT_DONATE_GOOGLE_FORM_URL}
+                  fieldIds={NT_DONATE_FIELD_IDS}
                   buttonGradientClass={NEW_TRIER_COLORS.GRADIENT_PRIMARY}
+                  onSubmit={makeNtDonateSubmit(NT_DONATE_GOOGLE_FORM_URL, NT_DONATE_FIELD_IDS)}
                 />
-              )}
             </div>
           </div>
         </div>
