@@ -1,213 +1,90 @@
 {
   "national": {
     "requestForm": {
-      "formUrl": "https://docs.google.com/forms/u/6/d/e/1FAIpQLSfM2eXGm1FuBLc6LX4JjaVDTPMbTQiVq2XHerTfZv9RS8zoyQ/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "organization": "entry.1800868177",
-        "location": "entry.2093919836",
-        "details": "entry.870310054"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/1348392f-3283-409d-866e-d1674b6eb6ff"
     },
     "contactForm": {
-      "formUrl": "https://docs.google.com/forms/u/6/d/e/1FAIpQLSfMkhmG9LDTKS5mQ2JF-ZOPsr0ChiuK3KP_6ZOwAwo4jvbcjQ/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "message": "entry.1800868177"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/0eb9a5ee-85a9-428e-b51b-8bb18554e89c"
+    },
+    "donateForm": {
+      "formUrl": "https://forms.binaryheart.org/forms/785e4b64-8212-4da8-ac3d-80ef4bf252aa"
     }
   },
   "NU": {
     "requestForm": {
-      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSddZQDz_Ck8Wqoh6zYE1ImULHHYX26Qxyp7bZYwvjUMD3bLIA/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1483664015",
-        "lastName": "entry.1747505557",
-        "email": "emailAddress",
-        "phone": "entry.1605165975",
-        "organization": "entry.1816132686",
-        "location": "entry.1948021502",
-        "details": "entry.1048459198"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/732b74e3-43e0-47e3-baae-f50e022f14cf"
     },
     "contactForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSdNmZ8IqrwFW4TE8OlmctiWeXUtgqTiLZkHTPN32TvREEYYyw/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "message": "entry.1800868177"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/6569b9e0-a0b2-48d2-8580-a57957b7c4c8"
     },
     "donateForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSeyuUXizQWZwenT6xFTK_uJBxYlCgfhma1uEiFvtl41ARA25Q/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "donationContents": "entry.1800868177",
-        "additionalNotes": "entry.659377643"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/2c0e8eaf-5dc4-4697-b3f3-ee5173f33903"
     }
   },
   "IU": {
     "requestForm": {
-      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSftf-9VgP7ycrDfqfaGcbRNHAPEJJAFjQyAFJahu1ty5PYedw/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1618152008",
-        "lastName": "entry.1715352673",
-        "email": "emailAddress",
-        "phone": "entry.2059514067",
-        "organization": "entry.1242020045",
-        "location": "entry.572480570",
-        "details": "entry.1516049223"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/6eadc86d-bbc8-4770-be51-d560de55068c"
     },
     "contactForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSefJr0tyjQmx_MlXwZ09VUjb3DBW71wfWTXNvRTuGg0szlMng/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "message": "entry.1800868177"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/886a4c7c-8ab7-4659-859c-a123a155392b"
     },
     "donateForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLScDIyzaVkdTpoTg3pCZOjGwpm2vVLiG2uwWtF9afiN5dTPBFg/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "donationContents": "entry.1800868177",
-        "additionalNotes": "entry.659377643"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/4e4f76f3-479f-4416-ba67-175132293283"
     }
   },
   "Purdue": {
+    "requestForm": {
+      "formUrl": "https://forms.binaryheart.org/forms/e7e26b52-5a98-4efc-a496-f44620252413"
+    },
     "contactForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSfj7W0pGl81PBl_QEAYQbVGojArN0FJx-PeU3MZFudt3SSdPA/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "message": "entry.1800868177"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/5eeaf935-b60c-4e7d-9f48-6cece40e587c"
     },
     "donateForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSck6mRjIfR4qZPGQE4JNzbeZ14lte3ia-AE4cmsstXTCX-Mng/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "donationContents": "entry.1800868177",
-        "additionalNotes": "entry.659377643"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/1f0d84ca-488a-4144-aaa0-50e98c50a595"
     }
   },
   "Rose-Hulman": {
     "requestForm": {
-      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfO0tXVii20kwsoj4ZiF-G53BjNg7SwIcHryyFe3qkY6I8OLw/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1381965016",
-        "lastName": "entry.1538668138",
-        "email": "emailAddress",
-        "phone": "entry.1274067171",
-        "organization": "entry.73474850",
-        "location": "entry.1250035965",
-        "details": "entry.1182213076"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/2c1cb102-ad40-4193-84aa-76e495ad2c9e"
     },
     "contactForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSe1v16uhPoogZRZ9OpleQaXBrmtuRah-9NY34ttaeax-jdNFw/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "message": "entry.1800868177"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/8485349e-66d1-45f6-b3fb-87faa6c92736"
     },
     "donateForm": {
-      "formUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSexTRlJ0dWzO8UQgK0RMwueknvY3SEUqXCjl53z07kA_Q4BTw/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "donationContents": "entry.1800868177",
-        "additionalNotes": "entry.659377643"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/a740cf8c-589f-4103-89f1-54be8dbe6198"
     }
   },
   "NT": {
     "requestForm": {
-      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdWXFXY3wgRfNyW6RCThgzoO9yKK2KcyjJ5ZudcKJrmHgXQzQ/formResponse",
-      "fieldIds": {
-        "firstName": "entry.440179885",
-        "lastName": "entry.1537982762",
-        "email": "emailAddress",
-        "phone": "entry.748567796",
-        "organization": "entry.948200165",
-        "location": "entry.1600922283",
-        "details": "entry.1225728700"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/bf4876c2-a2ee-46e3-a175-55321b8abda5"
     },
     "contactForm": {
-      "formUrl": "https://docs.google.com/forms/u/6/d/e/1FAIpQLSfohnccUTZild_Fvq-aF1QTVnx_FJEOVOJ6OFPzoUEhrWbkXQ/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "message": "entry.1800868177"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/ae05fa96-9b27-41cd-b3dd-b9d1c439feaf"
     },
     "donateForm": {
-      "formUrl": "https://docs.google.com/forms/u/6/d/e/1FAIpQLSdbmal7MkIn5rSH5fEh5MghICRhM1Lc-70wjaNaUDAhWT8aZA/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "donationContents": "entry.1800868177",
-        "additionalNotes": "entry.659377643",
-        "heardAbout": "entry.643784675"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/fcd6bcb7-ec5e-4797-a182-94d94e987d7c"
     }
   },
   "WP": {
+    "requestForm": {
+      "formUrl": "https://forms.binaryheart.org/forms/a67f208f-c0d8-471f-b17a-69626b394608"
+    },
     "contactForm": {
-      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdfGiSULR1WoP_qRumaSJ04Oyr3Z9-c2hEUR08pfVsnpI03iQ/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "message": "entry.1800868177"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/693e90ef-e0ad-4002-a449-f3f7b83b7f04"
     },
     "donateForm": {
-      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSerS4FbCTq9bVtzZ-YrwRmsdjbHeYFz8SuB2KMD4uxKQf5v9Q/formResponse",
-      "fieldIds": {
-        "firstName": "entry.1475264147",
-        "lastName": "entry.307727203",
-        "email": "entry.1302188399",
-        "phone": "entry.1751717741",
-        "donationContents": "entry.1800868177",
-        "additionalNotes": "entry.659377643"
-      }
+      "formUrl": "https://forms.binaryheart.org/forms/25293f3d-3bd3-4c76-b1af-a1a269371886"
+    }
+  },
+  "UMBC": {
+    "requestForm": {
+      "formUrl": "https://forms.binaryheart.org/forms/68d7df48-7bd1-431d-8d2a-f4c08b807d97"
+    },
+    "contactForm": {
+      "formUrl": "https://forms.binaryheart.org/forms/d7c1f4ff-0448-4f1b-bbe7-30989f5229e4"
+    },
+    "donateForm": {
+      "formUrl": "https://forms.binaryheart.org/forms/aaa73d7d-2c5f-4809-b7da-625bb197dd7d"
     }
   }
 }

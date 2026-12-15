@@ -135,7 +135,6 @@ export default function Donate() {
               {donateFormConfig && (
                 <DonateForm 
                   formUrl={donateFormConfig.formUrl}
-                  fieldIds={donateFormConfig.fieldIds}
                   buttonGradientClass={IU_COLORS.GRADIENT_PRIMARY}
                 />
               )}

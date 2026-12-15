@@ -1,4 +1,4 @@
-export interface DonateFormFieldIds {
+export interface NTDonateFieldIds {
   firstName: string;
   lastName: string;
   email: string;
@@ -8,7 +8,7 @@ export interface DonateFormFieldIds {
   heardAbout?: string;
 }
 
-export interface DonateFormData {
+export interface NTDonateFormData {
   firstName: string;
   lastName: string;
   email: string;
@@ -18,6 +18,6 @@ export interface DonateFormData {
   heardAbout: string;
 }
 
-export interface DonateFormSubmitInfo {
+export interface NTDonateSubmitInfo {
   secondsToFill: number;
 }

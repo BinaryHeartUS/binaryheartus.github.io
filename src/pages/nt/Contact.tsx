@@ -1,12 +1,10 @@
 import BinaryHeartText from '../../components/BinaryHeartText';
-import ContactForm from '../../components/ContactForm';
+import NTContactForm from './NTContactForm';
 import { NEW_TRIER_COLORS } from '../../utils/brandColors';
 import chaptersData from '../../data/chapters.json';
-import chapterForms from '../../data/chapterForms.json';
 
 export default function Contact() {
   const chapterData = chaptersData.highSchool.find(ch => ch.shortName === 'NT');
-  const contactFormConfig = chapterForms.NT?.contactForm;
 
   return (
     <main className="grow relative z-10">
@@ -142,13 +140,7 @@ export default function Contact() {
               </div>
 
               {/* Contact Form */}
-              {contactFormConfig && (
-                <ContactForm 
-                  formUrl={contactFormConfig.formUrl}
-                  fieldIds={contactFormConfig.fieldIds}
-                  buttonGradientClass={NEW_TRIER_COLORS.GRADIENT_PRIMARY}
-                />
-              )}
+              <NTContactForm />
             </div>
           </div>
         </div>

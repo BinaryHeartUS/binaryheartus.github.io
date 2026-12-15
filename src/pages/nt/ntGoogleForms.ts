@@ -1,6 +1,6 @@
-import type { DonateFormData, DonateFormFieldIds } from '../types/forms';
+import type { NTDonateFormData, NTDonateFieldIds } from './ntDonateTypes';
 
-export function submitDonateFormToGoogle(formUrl: string, fieldIds: DonateFormFieldIds, data: DonateFormData) {
+export function submitNtDonateFormToGoogle(formUrl: string, fieldIds: NTDonateFieldIds, data: NTDonateFormData) {
   const formBody = new URLSearchParams({
     [fieldIds.firstName]: data.firstName,
     [fieldIds.lastName]: data.lastName,

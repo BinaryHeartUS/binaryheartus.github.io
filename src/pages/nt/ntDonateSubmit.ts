@@ -1,5 +1,5 @@
-import type { DonateFormData, DonateFormFieldIds, DonateFormSubmitInfo } from '../../types/forms';
-import { submitDonateFormToGoogle } from '../../utils/googleForms';
+import type { NTDonateFormData, NTDonateFieldIds, NTDonateSubmitInfo } from './ntDonateTypes';
+import { submitNtDonateFormToGoogle } from './ntGoogleForms';
 
 const SALESFORCE = {
   endpoint: 'https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Di80000044X6m',
@@ -14,7 +14,7 @@ const SALESFORCE = {
   },
 };
 
-function submitToSalesforce(data: DonateFormData, info: DonateFormSubmitInfo) {
+function submitToSalesforce(data: NTDonateFormData, info: NTDonateSubmitInfo) {
   const body = new URLSearchParams({
     oid: SALESFORCE.orgId,
     retURL: `${window.location.origin}/`,
@@ -41,10 +41,10 @@ function submitToSalesforce(data: DonateFormData, info: DonateFormSubmitInfo) {
   });
 }
 
-export function makeNtDonateSubmit(formUrl: string, fieldIds: DonateFormFieldIds) {
-  return async (data: DonateFormData, info: DonateFormSubmitInfo) => {
+export function makeNtDonateSubmit(formUrl: string, fieldIds: NTDonateFieldIds) {
+  return async (data: NTDonateFormData, info: NTDonateSubmitInfo) => {
     const results = await Promise.allSettled([
-      submitDonateFormToGoogle(formUrl, fieldIds, data),
+      submitNtDonateFormToGoogle(formUrl, fieldIds, data),
       submitToSalesforce(data, info),
     ]);
     results

@@ -1,4 +1,4 @@
-export const HEARD_ABOUT_OPTIONS = [
+export const NT_HEARD_ABOUT_OPTIONS = [
   'Friend or family',
   'School or teacher',
   'Instagram',
