@@ -13,7 +13,7 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
-    "@binaryheartus/forms-renderer": "0.1.1",
+    "@binaryheartus/forms-renderer": "0.1.2",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-router-dom": "^7.12.0"
